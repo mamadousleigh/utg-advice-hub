@@ -1,0 +1,74 @@
+
+/* Card styling for advice container */
+body{
+  background-color:#bdb1b1;
+}
+.advice {
+	max-width: 400px;
+	margin: 40px auto;
+	padding: 2rem 1.5rem;
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.10), 0 1.5px 6px rgba(0,0,0,0.08);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.5rem;
+  text-transform: capitalize;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.advice h1 {
+	font-size: 1.3rem;
+	font-weight: 600;
+	color: #222;
+	text-align: center;
+	margin: 0;
+}
+
+.advice button {
+	padding: 0.7rem 1.5rem;
+	background: #4f8cff;
+	color: #fff;
+  text-transform: capitalize;
+	border: none;
+	border-radius: 8px;
+	font-size: 1rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+.advice button:hover {
+	background: #2563eb;
+}
+
+.advice p {
+	color: #666;
+	font-size: 1rem;
+	margin: 0;
+}
+.advice p span{
+  color: green;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Responsive styles for 768px and up */
+@media (min-width: 768px) {
+	.advice {
+		max-width: 600px;
+		padding: 3rem 2.5rem;
+		gap: 2rem;
+	}
+	.advice h1 {
+		font-size: 2rem;
+	}
+	.advice button {
+		font-size: 1.1rem;
+		padding: 1rem 2.5rem;
+	}
+	.advice p {
+		font-size: 1.1rem;
+	}
+}
